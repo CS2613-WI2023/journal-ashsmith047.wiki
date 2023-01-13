@@ -52,8 +52,42 @@ my_num =5
 >>*print("Hello User " + name)*
 
 **Calling function**
+
 >*sayhi("ashley")*
 
 **if statements**
+
+>*is_male = true*
+
+>*if is_male:*
+
+>> *print("whatever")*
+
+this would print the *whatever* but if *is_male = false* it would not print anything also make sure to indent
+
+> *elif* , *or* , *and*,  *not*, *==* , *<=*
+
+these are all different things to do with if statements
+
+**Dictionary**
+
+>*monthConversions = {*
+
+>> *"Jan" : "January",*
+
+>> *"Feb" : "February"*
+
+> *}*
+
+>*monthConversions.get("Feb"): this will give you the full name ***February***
+
+>*monthConversions.get("whatever", "not a valid key"): this will give you the full name if it is in function, if it is not it will print out ***not a valid key***
+
+**loops:** 
+
+> *for letter in "Giraffe Academy":
+
+>> *print(letter)*
+
 
 
