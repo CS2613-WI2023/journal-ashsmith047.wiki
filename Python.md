@@ -89,5 +89,50 @@ these are all different things to do with if statements
 
 >> *print(letter)*
 
+this prints out the letter in the string. so it would print out ***G*** ***i*** until there are no more letters
+
+> *for index in range(10):
+
+>> *print(index)*
+
+index is essentially i in java. this would print ***0-9***
+
+**Comments**
+> Comments are *#whatever I want* *''' multiple line comments '''* 
+
+**Classes and objects**
+
+>**make a new file for they objects**
+
+> *class Student:*
+
+>>*def __init__(self, name, major, gpa, is_on_probation ):*
+
+>>>*self.name = name*
+>>>*self.major = major*
+>>>*self.gpa= gpa*
+>>>*self.is_on_probation = is_on_probation *
+
+
+**in another class**
+from ***fileName*** import ***className***
+>*from Student import Student*
+
+>*student1 = Student("jim" , " buissness" , 3.5, false)*
+
+>*student1.gpa* : this will get you the gpa ***3.5*** 
+
+>def on_honor_roll(self):
+
+>> if self.gpa >=>3.5:
+
+>>> return true
+
+>>else: 
+
+>>> return False
+
+***you can have functions inside the classes***
+
 
 
