@@ -2,15 +2,8 @@
 ## Syntax
 **Variables:** don't need to declare the type
 
-> **ex:** *character_name = "Mike"*
-
 **print statements:** *print("whatever it is")*
-
-**Strings:** 
-
-**there are more functions these are just the most common**
-
->example: *stringName = "testing"*
+need to have *(str(variable))* to print variables
 
 >*len(stringName)* : this is the length of the string ***(7)***
 
@@ -19,9 +12,6 @@
 >*stringName.index("e")* : this gives us the first index of that character ***(1)*** , you can also put in words and it will return where the beginning of it starts.
 
 >*stringName.replace("testing", "hello")* : this replaces the first word inputted with the second word.
-
-my_num =5
->*str(my_num)* : this makes a number a string function
 
 **imports**
 >*from math import* : this gives us a bunch of math functions
@@ -33,15 +23,15 @@ my_num =5
 
 **there are more functions these are just the most common**
 
-> *friends = ["mike", "karen", "Jim"]* : stores multiple values kind of like arrays
+> *friends = ["mike", "karen", "Jim"]* : stores multiple values kind of like arrays. does not have to be the same type
 
-> *friend = ["mike", 22, false]* : does not have to be the same type
-
-> *friends[2]* : access the value at that index ***Jim***
+ > *friends[2]* : access the value at that index ***Jim***
 
 > *friends.append("Creed")* : this lets you add onto the lists at the end
 
 > *friends.insert(1,"kelly")* : this lets you add the name into that index all other values will be pushed ***mike **kelly** karen Jim***
+
+use lists a ton! 
 
 **functions**
 
@@ -59,11 +49,6 @@ my_num =5
 
 >*is_male = true*
 
->*if is_male:*
-
->> *print("whatever")*
-
-this would print the *whatever* but if *is_male = false* it would not print anything also make sure to indent
 
 > *elif* , *or* , *and*,  *not*, *==* , *<=*
 
@@ -83,14 +68,6 @@ these are all different things to do with if statements
 
 >*monthConversions.get("whatever", "not a valid key"): this will give you the full name if it is in function, if it is not it will print out ***not a valid key***
 
-**loops:** 
-
-> *for letter in "Giraffe Academy":
-
->> *print(letter)*
-
-this prints out the letter in the string. so it would print out ***G*** ***i*** until there are no more letters
-
 > *for index in range(10):
 
 >> *print(index)*
@@ -101,38 +78,8 @@ index is essentially i in java. this would print ***0-9***
 > Comments are *#whatever I want* *''' multiple line comments '''* 
 
 **Classes and objects**
+*class shortTermRenter(renter):*
 
->**make a new file for they objects**
-
-> *class Student:*
-
->>*def __init__(self, name, major, gpa, is_on_probation ):*
-
->>>*self.name = name*
->>>*self.major = major*
->>>*self.gpa= gpa*
->>>*self.is_on_probation = is_on_probation *
-
-
-**in another class**
-from ***fileName*** import ***className***
->*from Student import Student*
-
->*student1 = Student("jim" , " buissness" , 3.5, false)*
-
->*student1.gpa* : this will get you the gpa ***3.5*** 
-
->def on_honor_roll(self):
-
->> if self.gpa >=>3.5:
-
->>> return true
-
->>else: 
-
->>> return False
-
-***you can have functions inside the classes***
-
+###Supported Paradigms
 
 
