@@ -25,6 +25,11 @@ printing
       [else
        (print newShape2)]))
 
+
+or 
+
+    (if(< x y).... )
+
 **Recursion**
 
 create a function:
