@@ -93,6 +93,8 @@ This is a way to store values similar to an array in other languages.  This exam
 
 ***https://docs.racket-lang.org/reference/pairs.html***
 
+***https://docs.racket-lang.org/reference/file-ports.html***
+
 cons/lists video 
 
 ***https://www.youtube.com/watch?v=Qy3_zTbQRmE&t=183s***
