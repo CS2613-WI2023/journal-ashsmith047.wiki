@@ -26,9 +26,9 @@ printing
        (print newShape2)]))
 
 
-or 
+or but this has to be an if and else statement ( not used a lot)
 
-    (if(< x y).... )
+    (if(< x y)....<first condition> <second condition>)
 
 **Recursion**
 
@@ -40,7 +40,7 @@ create a function:
    
      (<fucntionName> <input +changeToStopRecursion>)
 
-# math
+***math***
  
 you need to put the calculations at the beginning . 
 
@@ -53,6 +53,11 @@ This will print the numbers between 10-20
       (range 10  20)
 
 
+***equal***
+
+This compares the first word and the second word if it is the same then it will do the function or return true.
+
+      ((eq? <'first word>'<second Word>) <function or return>)
 
 # Data Structures
 
@@ -68,10 +73,9 @@ This draws a rectangle onto the screen
 
 **Cons**
 
-This is function that accepts two values when the second argument is not empty. This joins he the cons and are printed with a dot. The example bellow would print '("banana" . "split"). This is more often than not adding a list together.
+This is function that accepts two values when the second argument is not empty. This joins he the cons and are printed. The example bellow would print (' 1 2 3 ). This is more often than not adding a list together.
 
-     (cons "banana" "split")
-
+     (cons 1 (list 2 3)
 
 ***Lists***
 
@@ -82,6 +86,37 @@ This is a way to store values similar to an array in other languages.  This exam
         (first list)
 
         (rest list)
+
+apply this takes in a list and then does the math function associated with it. This would output 10. The second one would output 4. There are other functions as well min, max + - * / etc. 
+
+       (apply + '(1 2 3 4))
+       
+        (apply max '(1 2 3 4))
+
+*** empty***
+
+This is to check if the list is empty and if so returns something
+
+       (cond
+        
+        [(empty? <list>) <return what you want>]
+
+***Files***
+with-input-from-file allows us to use a block of code with the file as an input source. Needs two arguments String (file path) and a function. 
+
+       (with-input-from-file "<path/file.txt>"
+       
+        (lambda ()
+
+        (<function>(current-input-port))))
+
+reading an input from files is 
+
+(define <variableForInput>(read input))
+
+***maps***
+
+This goes with lists. If you have a function that takes in a list and call it with maps it will apply that function to everything in the list
 
 # LINKS
 
@@ -95,6 +130,13 @@ This is a way to store values similar to an array in other languages.  This exam
 
 ***https://docs.racket-lang.org/reference/file-ports.html***
 
+***https://docs.racket-lang.org/rosette-guide/sec_equality.html***
+
 cons/lists video 
 
 ***https://www.youtube.com/watch?v=Qy3_zTbQRmE&t=183s***
+
+maps video
+
+***https://www.youtube.com/watch?v=J5iH3mr6CLU***
+
