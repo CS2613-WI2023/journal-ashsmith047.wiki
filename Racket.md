@@ -129,7 +129,57 @@ or can call it from the parameters instead of having it in the function
 
 (map addOne test))
 
+# Supported Paradigms
 
+*How have the basic building blocks been abstracted?* 
+
+Racket has a foreign interface that allows parenthesized c level programming. Programmers can use the c library to import functions and data structures to be used with racket values. 
+
+*Does racket support object-oriented, functional, logical and/or procedural programming?*
+
+Yes, racket supports all of those. It also supports multi paradigm programming language so it can provide suppose for more programming styles. 
+
+Object-oriented: Racket is class based oriented.
+
+Functional: It has functional programming. There is support for higher functions closures etc. 
+
+Logical: Racket has three logic programming languages Racklog, a Prolog-like language; a Datalog implementation and a miniKanren.
+
+Procedural programing: It supports procedural programming for loops
+
+*Can you be declarative, or imperative?*
+
+Racket is imperative. Its very much step by step for the code. 
+
+*Can you use dynamic typing or just static typing, does it even have types?*
+
+It uses Dynamic typing. This means that errors are not detected until the code is actually run. 
+
+*Does the language support polymorphism or inheritance or some similar concepts, what about multiple inheritance?
+
+It uses parametric polymorphism. It allows abstraction to types and values.
+
+ 
+# Under the Hood
+*Do you use the language to script or program?*
+
+Racket is a programming language , but there is a way to turn racket files into an executable scripts. 
+
+*How is it interpreted, compiled, built into executables etc.* 
+
+Racket uses a compiler called racket that is the core compiler, interpreter and run time system. It compiles in two stages. The first being bytecode form. Then it changes to machine code. 
+
+*How does the language manage memory?* 
+
+Racket uses the garbage collector like in C. You can use both malloc and allocation function. 
+
+*Do you have direct access to memory through the language?* 
+  
+Yes it has direct memory features ( pointers memory allocation) 
+
+*How good is the language at interfacing with other languages,or programs written in other languages, or hardware?* 
+
+Racket is really good with other language interface. It is designed to work with other languages specifiaclly C and java but there are others.  It can pass foreign libraries and data between the 2 languages. 
 
 # LINKS
 
@@ -153,3 +203,7 @@ maps video
 
 ***https://www.youtube.com/watch?v=J5iH3mr6CLU***
 
+
+basics power point ( download)
+
+***https://home.adelphi.edu/~pe16132/csc270/ppt/racket/RacketIntro.ppt*** 
