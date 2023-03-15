@@ -93,7 +93,7 @@ apply this takes in a list and then does the math function associated with it. T
        
         (apply max '(1 2 3 4))
 
-*** empty***
+***empty***
 
 This is to check if the list is empty and if so returns something
 
