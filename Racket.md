@@ -116,7 +116,20 @@ reading an input from files is
 
 ***maps***
 
-This goes with lists. If you have a function that takes in a list and call it with maps it will apply that function to everything in the list
+This goes with lists. In this example its going through the test list and adding one so it will end with ** 2 3 4 5**
+ If you have a function that takes in a list and call it with maps it will apply that function to everything in the list. 
+
+       (define test (list 1 2 3 4 ))
+       
+       (define(addOne test)
+        
+        (map (lambda (x) add1 x)) test))
+
+or can call it from the parameters instead of having it in the function
+
+(map addOne test))
+
+
 
 # LINKS
 
