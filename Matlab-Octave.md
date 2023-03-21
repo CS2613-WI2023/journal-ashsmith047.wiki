@@ -31,6 +31,9 @@ This shows us all the variables declared
 
       whos
 
+
+**If we dont have ; it will not create the varibles but will not return them in our terminal window.**
+
 # Links
 
 https://www.youtube.com/watch?v=7f50sQYjNRA 
