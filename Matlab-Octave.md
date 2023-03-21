@@ -12,8 +12,29 @@ You can declare the variables as below and use them as such. These will appear i
      y=8
      v = x+y 
 
+***Arrays***
+
+This will return **1 2 3 4 5 6 7  8 9 10**
+      x=1:10
+ 
+this makes the away downwards 
+
+1
+
+2
+
+3
+
+ect 
+      x'
+
+
+
 
 ***Strings***
+
+
+
 
 
 # Data Structures
@@ -31,8 +52,24 @@ This shows us all the variables declared
 
       whos
 
+Comments 
+          %this is a comment
 
-**If we dont have ; it will not create the varibles but will not return them in our terminal window.**
+**If we dont have ; it will not create the variables but will not return them in our terminal window.**
+
+This example will NOT output anything but will create the variables
+  
+       x =10;
+       y=x + 7;
+       w = x + y; 
+
+
+This example will create the variables and output w
+  
+       x =10;
+       y=x + 7;
+       w = x + y;
+       w
 
 # Links
 
