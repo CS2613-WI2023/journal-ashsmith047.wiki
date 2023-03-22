@@ -175,4 +175,8 @@ Sections will run independently. you can run different things in the same script
         %% section Name
 # Links
 
+basics of matlab
 https://www.youtube.com/watch?v=7f50sQYjNRA 
+
+importing a csv
+https://www.youtube.com/watch?v=EcTxVePiobA
