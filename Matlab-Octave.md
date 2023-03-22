@@ -28,7 +28,17 @@ this makes the away downwards
 ect 
       x'
 
+OR 
 
+this will generate the amount of values between the starting and end values. ***;*** will add a new row to the array 
+
+     x = linespace[<starting value>, <end value> <amount of values>]
+
+       
+ if you add to x then it will add the value to everything in the array.
+
+
+           x+ 2
 
 
 ***Strings***
