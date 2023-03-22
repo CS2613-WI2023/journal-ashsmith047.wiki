@@ -56,6 +56,41 @@ or we can use
 
      A(end)
 
+
+
+returns a random number between 1-10. second creates an array of 10 numbers
+  
+
+     A=randi(10)
+     A = randi(10,1,10)
+
+![image](https://user-images.githubusercontent.com/108498587/227033507-55cfb518-ec2b-4b42-9a1f-28a6dcf008ae.png)
+
+
+
+if statements: 
+
+In this we are seeing if 3 is repeated 3 or more times in the random array
+
+        if sum(A==3)>=3
+          disp('test')
+        end
+   
+![image](https://user-images.githubusercontent.com/108498587/227034109-5ebc1905-0039-45bb-950f-6faa6382bfe8.png)
+    
+
+
+loops 
+
+      for i= 1:10
+          i
+      end
+
+
+         for i = 1:length(A)
+          i
+      end
+
 ***Strings***
 
 
@@ -132,6 +167,12 @@ plotting a graph:
 
 ![image](https://user-images.githubusercontent.com/108498587/227032237-7dabf1e0-2f79-4254-b729-05085d96f08f.png)
 
+
+sections
+
+Sections will run independently. you can run different things in the same script. run vs run section. 
+
+        %% section Name
 # Links
 
 https://www.youtube.com/watch?v=7f50sQYjNRA 
