@@ -182,4 +182,6 @@ importing a csv
 https://www.youtube.com/watch?v=EcTxVePiobA
 
 fitted curves
-https://www.youtube.com/watch?v=0pqSL3ezwVo 
+https://www.youtube.com/watch?v=0pqSL3ezwVo
+
+https://www.mathworks.com/help/matlab/ref/feval.html  
