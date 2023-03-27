@@ -180,3 +180,6 @@ https://www.youtube.com/watch?v=7f50sQYjNRA
 
 importing a csv
 https://www.youtube.com/watch?v=EcTxVePiobA
+
+fitted curves
+https://www.youtube.com/watch?v=0pqSL3ezwVo 
