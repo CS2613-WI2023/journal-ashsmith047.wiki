@@ -168,6 +168,19 @@ plotting a graph:
 ![image](https://user-images.githubusercontent.com/108498587/227032237-7dabf1e0-2f79-4254-b729-05085d96f08f.png)
 
 
+***Pie graph***
+
+figure; 
+      pie([<percent>,isoscelesPercent, scalenePercent, rigthPercent], {'<nameOfThePercent>', 'Isosceles', 'Scalene', 'Right angle'});
+      title('Triangle Types');
+      legend('Location', 'bestoutside', 'Fontsize', 13.5);
+
+***Reading csv files***
+This will open the csv file and makes test all the values in the first colum 
+
+        data = csvread('<Name>.csv');
+        test =data(:,1); 
+ 
 sections
 
 Sections will run independently. you can run different things in the same script. run vs run section. 
