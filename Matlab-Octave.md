@@ -201,40 +201,42 @@ Sections will run independently. you can run different things in the same script
 
 
 # Supported paradigms:
-*How have the basic building blocks been abstracted?*
+**How have the basic building blocks been abstracted?**
 
  Matlab does not force subclasses to implement methods with the same signature or attributes. 
 
-*Does the language support object-oriented, functional, logical and/or procedural programming?*
+**Does the language support object-oriented, functional, logical and/or procedural programming?**
 
 It uses both procedural and object oriented techniques. It uses objects and ordinary functions together. 
 
 
-*Does it pass by value or by pointer/reference?*
+**Does it pass by value or by pointer/reference?**
 
 Matlab passes the by value. 
 
-*Does the language support polymorphism or inheritance or some similar concepts, what about multiple inheritance?*
+**Does the language support polymorphism or inheritance or some similar concepts, what about multiple inheritance?**
 
 It supports both inheritance from a super class and interfaces defined by abstract methods. It not only supports one inheritance but multiple. It also supports polymorphism which is generally used for math problems. 
 
 
 # Under the hood
-*Do you use the language to script or program?* 
+**Do you use the language to script or program?**
 
 It is a scripting language, but has has some functions. 
 
-*How is it interpreted, compiled, built into executables etc*
-It uses an interpreter, 
+**How is it interpreted, compiled, built into executables etc**
 
-*How does the language manage memory?*
+It uses an interpreter. 
+
+**How does the language manage memory?**
 
 It stores the number or charector it allocates a continous block of memory and stores it in that memory block. A lot of the code is in arrays. It also stores information about the array data such as class dimensions in a different block of memory called header. 
 
 
-*How good is the language at interfacing with other languages, or programs written in other languages, or hardware?*
+**How good is the language at interfacing with other languages, or programs written in other languages, or hardware?**
 
 It is fairly good at it depending on the language. You can convert matlab into C C++ very easily. You can also call functions and object from another language. 
+
 # Links
 
 basics of matlab
